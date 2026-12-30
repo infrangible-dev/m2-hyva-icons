@@ -2,28 +2,32 @@
     "name": "infrangible/m2-hyva-icons",
     "description": "Adds extra SVG icons in outline and solid style to Hyvä theme stores, for use by other Infrangible Hyvä modules and custom templates.",
     "type": "magento2-module",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "license": "MIT",
     "keywords": [
         "Magento",
         "Magento 2",
         "Adobe Commerce",
+        "Foundation",
         "Hyvä"
     ],
-    "homepage": "https://github.com/infrangible-dev/m2-hyva-icons",
+    "homepage": "https://www.infrangible.dev/modules/hyva-icons",
     "authors": [
         {
             "name": "Andreas Knollmann",
-            "email": "a.knollmann@seak.dev",
-            "homepage": "https://www.seak.dev",
+            "email": "a.knollmann@infrangible.dev",
+            "homepage": "https://www.infrangible.dev",
             "role": "Developer"
         }
     ],
     "require": {
-        "php": ">=7.1",
-        "magento/framework": "~102.0.0|~103.0.0",
-        "infrangible/m2-foundation": "~2.2.0",
-        "hyva-themes/magento2-theme-module": "*"
+        "php": ">=8.1",
+        "hyva-themes/magento2-theme-module": "~1.3.11||~1.4.0||~1.5.0",
+        "infrangible/m2-foundation": "~3.0.1",
+        "magento/framework": "~103.0.6"
+    },
+    "require-dev": {
+        "infrangible/phpstan-magento": "~1.2.0"
     },
     "autoload": {
         "files": [
